@@ -34,7 +34,7 @@
 		DETAILS_FIELDS = '[name^="artworkCaption"], [name^="artworkCredit"], ' +
 			'[name^="description"], [name^="creator"], #dependentFilesGridDiv',
 		WAIT_STEP_MS = 100,
-		WAIT_TRIES = 150;
+		WAIT_TRIES = 1200;
 
 	/** @return {boolean} Whether the editor wants to go through the steps. */
 	function reviewWanted() {

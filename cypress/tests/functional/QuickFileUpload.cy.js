@@ -79,6 +79,10 @@ describe('Quick File Upload plugin', function() {
 		$wizard.on('wizardClose', () => {
 			win.qfuTest.closed = true;
 		});
+		$wizard.on('fileUploaded', () => {
+			win.qfuTest.uploaded = Date.now();
+		});
+		win.qfuTest.opened = Date.now();
 	}));
 
 	const upload = () => {
@@ -124,6 +128,12 @@ describe('Quick File Upload plugin', function() {
 			upload();
 			cy.window().then((win) => {
 				cy.log('step after the upload: ' + win.jQuery('#qfuTest [id^="fileUploadWizard"]').tabs('option', 'active'));
+			});
+			cy.wait(20000);
+			cy.window().then((win) => {
+				cy.log('after 20 s: ' + JSON.stringify(win.qfuTest) + ' step=' + win.jQuery('#qfuTest [id^="fileUploadWizard"]').tabs('option', 'active')
+					+ ' continue disabled=' + win.jQuery('#qfuTest #continueButton').is(':disabled') + ' review=' + win.localStorage.getItem('quickFileUpload.reviewDetails')
+					+ ' buttons=' + win.jQuery('#qfuTest #continueButton').length + ' text=' + win.jQuery('#qfuTest').text().replace(/\s+/g, ' ').slice(0, 300));
 			});
 			cy.window().its('qfuTest.closed', {timeout: 90000}).should('eq', true);
 			cy.window().then((win) => {
