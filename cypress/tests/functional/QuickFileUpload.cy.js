@@ -93,12 +93,20 @@ describe('Quick File Upload plugin', function() {
 				$genre.val($genre.find('option[value!=""]').first().val()).trigger('change');
 			}
 		});
-		cy.get('#qfuTest [id^="plupload"]').should('exist').then(($el) => {
-			cy.window().then((win) => {
-				win.jQuery.pkp.classes.Handler.getHandler(win.jQuery($el[0])).pluploader
-					.addFile(new win.File(['%PDF-1.4\n% quickFileUpload\n'], fileName, {type: 'application/pdf'}));
-			});
+		// The uploader starts on its own after the genre is chosen: wait for it before adding the file.
+		cy.window().should((win) => {
+			const el = win.document.querySelector('#qfuTest [id^="plupload"]');
+			const handler = el && win.jQuery.pkp.classes.Handler.getHandler(win.jQuery(el));
+			expect(handler && handler.pluploader && handler.pluploader.runtime, 'uploader ready').to.be.ok;
 		});
+		cy.wait(1000);
+		cy.window().then((win) => {
+			const el = win.document.querySelector('#qfuTest [id^="plupload"]');
+			const uploader = win.jQuery.pkp.classes.Handler.getHandler(win.jQuery(el)).pluploader;
+			uploader.addFile(new win.File(['%PDF-1.4\n% quickFileUpload\n'], fileName, {type: 'application/pdf'}));
+			expect(uploader.files.length, 'file queued').to.be.greaterThan(0);
+		});
+		cy.window().its('qfuTest.uploaded', {timeout: 60000}).should('be.a', 'number');
 	};
 
 	const filesOf = (target) => cy.window().then((win) => cy.wrap(win.fetch(pageUrl('api/v1/submissions/' + target.submission.id + '/files')
@@ -126,15 +134,6 @@ describe('Quick File Upload plugin', function() {
 		findSubmission().then((target) => {
 			openWizard(target);
 			upload();
-			cy.window().then((win) => {
-				cy.log('step after the upload: ' + win.jQuery('#qfuTest [id^="fileUploadWizard"]').tabs('option', 'active'));
-			});
-			cy.wait(20000);
-			cy.window().then((win) => {
-				cy.log('after 20 s: ' + JSON.stringify(win.qfuTest) + ' step=' + win.jQuery('#qfuTest [id^="fileUploadWizard"]').tabs('option', 'active')
-					+ ' continue disabled=' + win.jQuery('#qfuTest #continueButton').is(':disabled') + ' review=' + win.localStorage.getItem('quickFileUpload.reviewDetails')
-					+ ' buttons=' + win.jQuery('#qfuTest #continueButton').length + ' text=' + win.jQuery('#qfuTest').text().replace(/\s+/g, ' ').slice(0, 300));
-			});
 			cy.window().its('qfuTest.closed', {timeout: 90000}).should('eq', true);
 			cy.window().then((win) => {
 				expect(win.jQuery('#qfuTest [id^="fileUploadWizard"]').tabs('option', 'active'), 'last step').to.eq(2);
