@@ -34,7 +34,8 @@ Upload the release package in Settings > Website > Plugins > Upload a new plugin
 
 ## Tests
 
-- `tests/`: unit tests for the translations (38 locales, the same keys as `en`) and for what the plugin relies on in the core of the running application.
+- `tests/`: unit tests for the language preset of a new galley, for what the plugin relies on in the core of the running application (wizard, its button and events, galley form) and for the translations (38 locales, the same keys as `en`).
+- `cypress/tests/functional/`: the wizard finishing by itself after an upload (file in the submission), the box that keeps the steps, and the language of a new galley.
 - Tested by hand in OJS 3.5.0-7 and OMP 3.5.0-7: upload in one step in the production files, the box that keeps the steps, cancel, a new galley with the language of the article, no error in the browser console or the PHP log.
 
 ## Credits
@@ -85,7 +86,8 @@ Envie o pacote da versão em Configurações > Website > Plugins > Enviar novo p
 
 ### Testes
 
-- `tests/`: testes unitários das traduções (38 idiomas, as mesmas chaves do `en`) e do que o plugin usa do núcleo da aplicação em execução.
+- `tests/`: testes unitários do idioma de uma nova composição final, do que o plugin usa do núcleo da aplicação em execução (assistente, botão e eventos dele, formulário da composição) e das traduções (38 idiomas, as mesmas chaves do `en`).
+- `cypress/tests/functional/`: o assistente terminando sozinho depois do envio (arquivo na submissão), a caixa que mantém os passos e o idioma de uma nova composição final.
 - Testado à mão no OJS 3.5.0-7 e no OMP 3.5.0-7: envio numa etapa nos arquivos de editoração, a caixa que mantém os passos, cancelar, nova composição final com o idioma do artigo, nenhum erro no console do navegador nem no log do PHP.
 
 ### Créditos
