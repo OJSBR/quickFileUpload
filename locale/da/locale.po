@@ -1,0 +1,20 @@
+msgid ""
+msgstr ""
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Last-Translator: OJSBR\n"
+"Language-Team: OJSBR\n"
+"Language: da\n"
+
+#, fuzzy
+msgid "plugins.generic.quickFileUpload.displayName"
+msgstr "Hurtig filoverførsel"
+
+#, fuzzy
+msgid "plugins.generic.quickFileUpload.description"
+msgstr "Overfører en fil i overførselsvinduet i arbejdsgangen i ét trin, uden at klikke på \"Fortsæt\", \"Fortsæt\" og \"Fuldfør\" efter hver overførsel, og vælger artiklens hovedsprog som sprog for en ny publiceringsversion."
+
+#, fuzzy
+msgid "plugins.generic.quickFileUpload.reviewDetails"
+msgstr "Gennemgå detaljerne før fuldførelse"

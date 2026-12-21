@@ -1,0 +1,20 @@
+msgid ""
+msgstr ""
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Last-Translator: OJSBR\n"
+"Language-Team: OJSBR\n"
+"Language: eu\n"
+
+#, fuzzy
+msgid "plugins.generic.quickFileUpload.displayName"
+msgstr "Fitxategien karga azkarra"
+
+#, fuzzy
+msgid "plugins.generic.quickFileUpload.description"
+msgstr "Fitxategi bat lan-fluxuaren karga-leihoan urrats bakarrean kargatzen du, karga bakoitzaren ondoren \"Jarraitu\", \"Jarraitu\" eta \"Osatu\" sakatu gabe, eta artikuluaren hizkuntza nagusia hautatzen du galerada berri baten hizkuntza gisa."
+
+#, fuzzy
+msgid "plugins.generic.quickFileUpload.reviewDetails"
+msgstr "Berrikusi xehetasunak osatu aurretik"

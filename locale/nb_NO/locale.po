@@ -1,0 +1,20 @@
+msgid ""
+msgstr ""
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Last-Translator: OJSBR\n"
+"Language-Team: OJSBR\n"
+"Language: nb_NO\n"
+
+#, fuzzy
+msgid "plugins.generic.quickFileUpload.displayName"
+msgstr "Rask filopplasting"
+
+#, fuzzy
+msgid "plugins.generic.quickFileUpload.description"
+msgstr "Laster opp en fil i opplastingsvinduet i arbeidsflyten i ett trinn, uten å trykke \"Fortsett\", \"Fortsett\" og \"Fullfør\" etter hver opplasting, og velger artikkelens hovedspråk som språk for en ny publiseringsversjon."
+
+#, fuzzy
+msgid "plugins.generic.quickFileUpload.reviewDetails"
+msgstr "Se gjennom detaljene før fullføring"

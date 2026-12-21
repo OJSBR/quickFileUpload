@@ -1,0 +1,17 @@
+msgid ""
+msgstr ""
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Last-Translator: OJSBR\n"
+"Language-Team: OJSBR\n"
+"Language: nl\n"
+
+msgid "plugins.generic.quickFileUpload.displayName"
+msgstr "Snel bestanden uploaden"
+
+msgid "plugins.generic.quickFileUpload.description"
+msgstr "Uploadt een bestand in het uploadvenster van de workflow in één stap, zonder na elke upload op \"Doorgaan\", \"Doorgaan\" en \"Voltooien\" te klikken, en selecteert de hoofdtaal van het artikel als taal van een nieuwe drukproef."
+
+msgid "plugins.generic.quickFileUpload.reviewDetails"
+msgstr "Details controleren voor het voltooien"

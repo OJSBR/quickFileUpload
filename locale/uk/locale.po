@@ -1,0 +1,20 @@
+msgid ""
+msgstr ""
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Last-Translator: OJSBR\n"
+"Language-Team: OJSBR\n"
+"Language: uk\n"
+
+#, fuzzy
+msgid "plugins.generic.quickFileUpload.displayName"
+msgstr "Швидке завантаження файлів"
+
+#, fuzzy
+msgid "plugins.generic.quickFileUpload.description"
+msgstr "Завантажує файл у вікні завантаження робочого процесу за один крок, без натискання «Продовжити», «Продовжити» і «Завершити» після кожного завантаження, і вибирає основну мову статті як мову нового гранку."
+
+#, fuzzy
+msgid "plugins.generic.quickFileUpload.reviewDetails"
+msgstr "Переглянути відомості перед завершенням"

@@ -1,0 +1,20 @@
+msgid ""
+msgstr ""
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Last-Translator: OJSBR\n"
+"Language-Team: OJSBR\n"
+"Language: ms\n"
+
+#, fuzzy
+msgid "plugins.generic.quickFileUpload.displayName"
+msgstr "Muat naik fail pantas"
+
+#, fuzzy
+msgid "plugins.generic.quickFileUpload.description"
+msgstr "Memuat naik fail dalam tetingkap muat naik aliran kerja dalam satu langkah, tanpa menekan \"Teruskan\", \"Teruskan\" dan \"Selesai\" selepas setiap muat naik, dan memilih bahasa utama artikel sebagai bahasa galei baharu."
+
+#, fuzzy
+msgid "plugins.generic.quickFileUpload.reviewDetails"
+msgstr "Semak butiran sebelum selesai"

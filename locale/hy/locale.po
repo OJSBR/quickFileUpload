@@ -1,0 +1,20 @@
+msgid ""
+msgstr ""
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Last-Translator: OJSBR\n"
+"Language-Team: OJSBR\n"
+"Language: hy\n"
+
+#, fuzzy
+msgid "plugins.generic.quickFileUpload.displayName"
+msgstr "Ֆայլերի արագ վերբեռնում"
+
+#, fuzzy
+msgid "plugins.generic.quickFileUpload.description"
+msgstr "Վերբեռնում է ֆայլը աշխատանքային հոսքի վերբեռնման պատուհանում մեկ քայլով՝ առանց յուրաքանչյուր վերբեռնումից հետո սեղմելու «Շարունակել», «Շարունակել» և «Ավարտել», և ընտրում է հոդվածի հիմնական լեզուն որպես նոր տարբերակի լեզու։"
+
+#, fuzzy
+msgid "plugins.generic.quickFileUpload.reviewDetails"
+msgstr "Ստուգել մանրամասները ավարտելուց առաջ"

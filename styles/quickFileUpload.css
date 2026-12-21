@@ -1,0 +1,22 @@
+/**
+ * @file plugins/generic/quickFileUpload/styles/quickFileUpload.css
+ *
+ * Copyright (c) 2026 OJSBR (https://ojsbr.com)
+ * Distributed under the GNU GPL v3. For full terms see the file docs/COPYING.
+ *
+ * The box "Review the details before completing" of the upload window.
+ */
+.quickFileUpload__review {
+	display: flex;
+	align-items: center;
+	gap: 0.5rem;
+	margin: 1rem 0 0;
+	font-size: 0.875rem;
+	line-height: 1.4;
+	cursor: pointer;
+}
+
+.quickFileUpload__review input {
+	margin: 0;
+	flex: none;
+}

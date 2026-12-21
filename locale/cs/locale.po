@@ -1,0 +1,20 @@
+msgid ""
+msgstr ""
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Last-Translator: OJSBR\n"
+"Language-Team: OJSBR\n"
+"Language: cs\n"
+
+#, fuzzy
+msgid "plugins.generic.quickFileUpload.displayName"
+msgstr "Rychlé nahrávání souborů"
+
+#, fuzzy
+msgid "plugins.generic.quickFileUpload.description"
+msgstr "Nahraje soubor v okně pro nahrávání v pracovním postupu v jednom kroku, bez klikání na „Pokračovat“, „Pokračovat“ a „Dokončit“ po každém nahrání, a vybere hlavní jazyk článku jako jazyk nové sazby."
+
+#, fuzzy
+msgid "plugins.generic.quickFileUpload.reviewDetails"
+msgstr "Zkontrolovat podrobnosti před dokončením"

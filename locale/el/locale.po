@@ -1,0 +1,20 @@
+msgid ""
+msgstr ""
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Last-Translator: OJSBR\n"
+"Language-Team: OJSBR\n"
+"Language: el\n"
+
+#, fuzzy
+msgid "plugins.generic.quickFileUpload.displayName"
+msgstr "Γρήγορη μεταφόρτωση αρχείων"
+
+#, fuzzy
+msgid "plugins.generic.quickFileUpload.description"
+msgstr "Μεταφορτώνει ένα αρχείο στο παράθυρο μεταφόρτωσης της ροής εργασιών σε ένα βήμα, χωρίς να πατάτε «Συνέχεια», «Συνέχεια» και «Ολοκλήρωση» μετά από κάθε μεταφόρτωση, και επιλέγει την κύρια γλώσσα του άρθρου ως γλώσσα ενός νέου τυπογραφικού δοκιμίου."
+
+#, fuzzy
+msgid "plugins.generic.quickFileUpload.reviewDetails"
+msgstr "Έλεγχος λεπτομερειών πριν την ολοκλήρωση"
