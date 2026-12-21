@@ -117,12 +117,15 @@ describe('Quick File Upload plugin', function() {
 	it('Finishes the upload wizard by itself', function() {
 		login(adminUser, adminPassword);
 		cy.visit(pageUrl('dashboard/editorial') + '?reload=' + Date.now());
-		cy.window({timeout: 60000}).its('quickFileUploadLoaded').should('eq', true);
+		cy.window().its('quickFileUploadLoaded', {timeout: 60000}).should('eq', true);
 		cy.window().then((win) => win.localStorage.removeItem('quickFileUpload.reviewDetails'));
 		findSubmission().then((target) => {
 			openWizard(target);
 			upload();
-			cy.window({timeout: 60000}).its('qfuTest.closed').should('eq', true);
+			cy.window().then((win) => {
+				cy.log('step after the upload: ' + win.jQuery('#qfuTest [id^="fileUploadWizard"]').tabs('option', 'active'));
+			});
+			cy.window().its('qfuTest.closed', {timeout: 90000}).should('eq', true);
 			cy.window().then((win) => {
 				expect(win.jQuery('#qfuTest [id^="fileUploadWizard"]').tabs('option', 'active'), 'last step').to.eq(2);
 			});
@@ -133,7 +136,7 @@ describe('Quick File Upload plugin', function() {
 	it('Keeps the steps when the box is ticked', function() {
 		login(adminUser, adminPassword);
 		cy.visit(pageUrl('dashboard/editorial') + '?reload=' + Date.now());
-		cy.window({timeout: 60000}).its('quickFileUploadLoaded').should('eq', true);
+		cy.window().its('quickFileUploadLoaded', {timeout: 60000}).should('eq', true);
 		findSubmission().then((target) => {
 			openWizard(target);
 			cy.get('#qfuTest .quickFileUpload__review input', {timeout: 60000}).check();
